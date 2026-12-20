@@ -1,4 +1,4 @@
-# 孙先生的软件源
+# sk的软件源
 
 万能签 / AltStore / ESign 通用源，收录：
 - RyukGram（Instagram 增强版，链接指向官方源文件）
