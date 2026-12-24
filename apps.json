@@ -4,7 +4,7 @@
   "subtitle": "RyukGram + YTKACE + NeoFreeBird，下载链接直达官方项目",
   "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
-  "tintColor": "#0A84FF",
+  "tintColor": "0A84FF",
   "apps": [
     {
       "appPermissions": {
@@ -143,7 +143,17 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
+      },
+      "versions": [
+        {
+          "version": "21.51.1",
+          "date": "2026-12-22T18:51:28Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
+          "size": 146940564,
+          "localizedDescription": "YTKACE v1.3.1 based on YouTube 21.51.1. Official release: https://github.com/itzzace/ytkace/releases/tag/v1.3.1",
+          "minOSVersion": "17.0"
+        }
+      ]
     },
     {
       "name": "NeoFreeBird",
@@ -162,7 +172,17 @@
       "appPermissions": {
         "entitlements": [],
         "privacy": {}
-      }
+      },
+      "versions": [
+        {
+          "version": "12.53",
+          "date": "2026-12-17T18:53:24Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
+          "size": 280271774,
+          "localizedDescription": "NeoFreeBird v7.5.0 based on X 12.53. Official release: https://github.com/NeoFreeBird/app/releases/tag/v7.5.0",
+          "minOSVersion": "15.0"
+        }
+      ]
     }
   ],
   "news": []

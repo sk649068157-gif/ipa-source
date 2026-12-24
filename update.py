@@ -6,6 +6,19 @@ def get(url):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     return json.load(urllib.request.urlopen(req))
 
+def add_versions(app):
+    """补 AltStore 新格式 versions 数组，兼容万能签等客户端"""
+    if not app.get("versions"):
+        app["versions"] = [{
+            "version": app["version"],
+            "date": app.get("versionDate", ""),
+            "downloadURL": app["downloadURL"],
+            "size": app.get("size", 0),
+            "localizedDescription": app.get("versionDescription", ""),
+            "minOSVersion": app.get("minOSVersion", ""),
+        }]
+    return app
+
 ryuk = get("https://source.ryuksign.com/plugins")
 rel = get("https://api.github.com/repos/itzzace/ytkace/releases/latest")
 ipa = [a for a in rel["assets"] if a["name"].endswith(".ipa") and "iOS16" not in a["name"]][0]
@@ -54,8 +67,8 @@ source = {
     "subtitle": "RyukGram + YTKACE + NeoFreeBird，下载链接直达官方项目",
     "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
     "iconURL": ryuk["apps"][0].get("iconURL", ""),
-    "tintColor": "#0A84FF",
-    "apps": [ryuk["apps"][0], yt, nfb],
+    "tintColor": "0A84FF",
+    "apps": [add_versions(ryuk["apps"][0]), add_versions(yt), add_versions(nfb)],
     "news": [],
 }
 json.dump(source, open("apps.json", "w"), ensure_ascii=False, indent=2)
