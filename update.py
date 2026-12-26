@@ -234,14 +234,48 @@ nfb = {
     "appPermissions": {"entitlements": [], "privacy": {}},
 }
 
+# EeveeSpotify：维护方 SideloadLabs 自己的 AltStore 源，取 PATCHED 版（付费证书/巨魔用）
+eevee_src = get("https://raw.githubusercontent.com/SideloadLabs/SideloasLabs-AltSource/refs/heads/main/apps.json")
+eevee_raw = [a for a in eevee_src["apps"] if "PATCHED" in a["name"]][0]
+
+def real_size(url, fallback):
+    """维护方源里 size 写的是占位数字，用 Range 请求拿真实大小，失败保留已知值"""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0", "Range": "bytes=0-0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            cr = r.headers.get("Content-Range", "")
+            if "/" in cr:
+                return int(cr.rsplit("/", 1)[1])
+    except Exception:
+        pass
+    return fallback
+
+eevee = {
+    "name": "EeveeSpotify",
+    "bundleIdentifier": eevee_raw["bundleIdentifier"],
+    "developerName": "SideloadLabs",
+    "subtitle": "Spotify 增强版 · 无广告/免费听（付费证书版）",
+    "localizedDescription": "EeveeSpotify 是 iOS 版 Spotify 增强客户端：让 Spotify 以为你有 Premium，无广告免费听，另有自定义歌词等功能。这是 PATCHED 版，适用于付费证书签名。IPA 下载链接直达维护方 SideloadLabs 官方源文件，不重新打包。注意：不能下载歌曲离线听。",
+    "iconURL": eevee_raw.get("iconURL", ""),
+    "category": "entertainment",
+    "version": eevee_raw["version"],
+    "versionDate": eevee_raw.get("versionDate", ""),
+    "versionDescription": f"【中文版】EeveeSpotify 基于 Spotify {eevee_raw['version']}（PATCHED 版，付费证书用）。官方项目：https://github.com/SideloadLabs/EeveeSpotifyReincarnated",
+    "downloadURL": eevee_raw["downloadURL"],
+    "size": real_size(eevee_raw["downloadURL"], 143399928),
+    "minOSVersion": "15.0",
+    "tintColor": "1DB954",
+    "appPermissions": {"entitlements": [], "privacy": {}},
+}
+
 source = {
     "name": "孙先生的软件源",
     "identifier": "com.sun.source",
-    "subtitle": "RyukGram + YTKACE + NeoFreeBird，下载链接直达官方项目",
-    "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
+    "subtitle": "RyukGram + YTKACE + NeoFreeBird + EeveeSpotify，下载链接直达官方项目",
+    "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird、EeveeSpotify。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
     "iconURL": ryuk["apps"][0].get("iconURL", ""),
     "tintColor": "0A84FF",
-    "apps": [add_versions(localize_ryuk(ryuk["apps"][0])), add_versions(yt), add_versions(nfb)],
+    "apps": [add_versions(localize_ryuk(ryuk["apps"][0])), add_versions(yt), add_versions(nfb), add_versions(eevee)],
     "news": [],
 }
 json.dump(source, open("apps.json", "w"), ensure_ascii=False, indent=2)

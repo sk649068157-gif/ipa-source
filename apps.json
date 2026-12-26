@@ -1,8 +1,8 @@
 {
   "name": "孙先生的软件源",
   "identifier": "com.sun.source",
-  "subtitle": "RyukGram + YTKACE + NeoFreeBird，下载链接直达官方项目",
-  "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
+  "subtitle": "RyukGram + YTKACE + NeoFreeBird + EeveeSpotify，下载链接直达官方项目",
+  "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird、EeveeSpotify。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
   "tintColor": "0A84FF",
   "apps": [
@@ -180,6 +180,36 @@
           "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
           "size": 280271774,
           "localizedDescription": "【中文版】NeoFreeBird v7.5.0，基于 X 12.53。官方发布页：https://github.com/NeoFreeBird/app/releases/tag/v7.5.0",
+          "minOSVersion": "15.0"
+        }
+      ]
+    },
+    {
+      "name": "EeveeSpotify",
+      "bundleIdentifier": "com.spotify.client.patched",
+      "developerName": "SideloadLabs",
+      "subtitle": "Spotify 增强版 · 无广告/免费听（付费证书版）",
+      "localizedDescription": "EeveeSpotify 是 iOS 版 Spotify 增强客户端：让 Spotify 以为你有 Premium，无广告免费听，另有自定义歌词等功能。这是 PATCHED 版，适用于付费证书签名。IPA 下载链接直达维护方 SideloadLabs 官方源文件，不重新打包。注意：不能下载歌曲离线听。",
+      "iconURL": "https://files.catbox.moe/9fgova.JPG",
+      "category": "entertainment",
+      "version": "9.2.2",
+      "versionDate": "2026-12-1",
+      "versionDescription": "【中文版】EeveeSpotify 基于 Spotify 9.2.2（PATCHED 版，付费证书用）。官方项目：https://github.com/SideloadLabs/EeveeSpotifyReincarnated",
+      "downloadURL": "https://files.catbox.moe/gghsde.ipa",
+      "size": 143399928,
+      "minOSVersion": "15.0",
+      "tintColor": "1DB954",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "9.2.2",
+          "date": "2026-12-1",
+          "downloadURL": "https://files.catbox.moe/gghsde.ipa",
+          "size": 143399928,
+          "localizedDescription": "【中文版】EeveeSpotify 基于 Spotify 9.2.2（PATCHED 版，付费证书用）。官方项目：https://github.com/SideloadLabs/EeveeSpotifyReincarnated",
           "minOSVersion": "15.0"
         }
       ]
