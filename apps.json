@@ -135,10 +135,10 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/01/77/e7/0177e7c3-4911-c8e3-3a9f-c3b4c25ccad0/logo_youtube_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "category": "entertainment",
       "version": "21.51.1",
-      "versionDate": "2026-12-22T18:51:28Z",
-      "versionDescription": "【中文版】YTKACE v1.3.1，基于 YouTube 21.51.1。官方发布页：https://github.com/itzzace/ytkace/releases/tag/v1.3.1",
-      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
-      "size": 146940564,
+      "versionDate": "2026-12-27T21:40:24Z",
+      "versionDescription": "【中文版】YTKACE v1.3.2，基于 YouTube 21.51.1。官方发布页：https://github.com/itzzace/ytkace/releases/tag/v1.3.2",
+      "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+      "size": 147025223,
       "minOSVersion": "17.0",
       "appPermissions": {
         "entitlements": [],
@@ -147,10 +147,10 @@
       "versions": [
         {
           "version": "21.51.1",
-          "date": "2026-12-22T18:51:28Z",
-          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.1/YTKACE_1.3.1_YouTube_21.51.1.ipa",
-          "size": 146940564,
-          "localizedDescription": "【中文版】YTKACE v1.3.1，基于 YouTube 21.51.1。官方发布页：https://github.com/itzzace/ytkace/releases/tag/v1.3.1",
+          "date": "2026-12-27T21:40:24Z",
+          "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
+          "size": 147025223,
+          "localizedDescription": "【中文版】YTKACE v1.3.2，基于 YouTube 21.51.1。官方发布页：https://github.com/itzzace/ytkace/releases/tag/v1.3.2",
           "minOSVersion": "17.0"
         }
       ]
