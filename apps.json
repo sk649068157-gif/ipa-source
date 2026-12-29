@@ -1,8 +1,8 @@
 {
   "name": "孙先生的软件源",
   "identifier": "com.sun.source",
-  "subtitle": "RyukGram + YTKACE + NeoFreeBird + EeveeSpotify，下载链接直达官方项目",
-  "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird、EeveeSpotify。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
+  "subtitle": "RyukGram + YTKACE + YTMACE + NeoFreeBird + EeveeSpotify，下载链接直达官方项目",
+  "description": "个人自建源：RyukGram、YTKACE、YTMACE、NeoFreeBird、EeveeSpotify。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
   "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/e5/f2/30e5f206-5a5b-c586-5d94-619f69c53448/Placeholder.mill/400x400bb-75.png",
   "tintColor": "0A84FF",
   "apps": [
@@ -151,6 +151,35 @@
           "downloadURL": "https://github.com/itzzace/ytkace/releases/download/v1.3.2/YTKACE_1.3.2_YouTube_21.51.1.ipa",
           "size": 147025223,
           "localizedDescription": "【中文版】YTKACE v1.3.2，基于 YouTube 21.51.1。官方发布页：https://github.com/itzzace/ytkace/releases/tag/v1.3.2",
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
+      "name": "YTMACE",
+      "bundleIdentifier": "com.google.ios.youtubemusic",
+      "developerName": "itzzace",
+      "subtitle": "YouTube Music 增强版 · 后台播放/无广告/下载",
+      "localizedDescription": "YTMACE 是免费开源的 iOS YouTube Music 增强版（YTKACE 同作者），支持后台播放、无广告、下载、SponsorBlock 等。IPA 下载链接直达官方 GitHub 发布（itzzace/ytmace），不重新打包。需要 iOS 17 或更高版本。",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/7f/94067f8a-66ba-d58a-607b-9a7deb1e5532/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
+      "category": "entertainment",
+      "version": "9.51.1",
+      "versionDate": "2026-12-23T18:08:05Z",
+      "versionDescription": "【中文版】YTMACE v0.2.1，基于 YouTube Music 9.51.1。官方发布页：https://github.com/itzzace/ytmace/releases/tag/v0.2.1",
+      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
+      "size": 106355420,
+      "minOSVersion": "17.0",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      },
+      "versions": [
+        {
+          "version": "9.51.1",
+          "date": "2026-12-23T18:08:05Z",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
+          "size": 106355420,
+          "localizedDescription": "【中文版】YTMACE v0.2.1，基于 YouTube Music 9.51.1。官方发布页：https://github.com/itzzace/ytmace/releases/tag/v0.2.1",
           "minOSVersion": "17.0"
         }
       ]
