@@ -164,10 +164,10 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/7f/94067f8a-66ba-d58a-607b-9a7deb1e5532/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
       "category": "entertainment",
       "version": "9.51.1",
-      "versionDate": "2026-12-23T18:08:05Z",
-      "versionDescription": "【中文版】YTMACE v0.2.1，基于 YouTube Music 9.51.1。官方发布页：https://github.com/itzzace/ytmace/releases/tag/v0.2.1",
-      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
-      "size": 106355420,
+      "versionDate": "2027-01-01T22:01:43Z",
+      "versionDescription": "【中文版】YTMACE v0.2.2，基于 YouTube Music 9.51.1。官方发布页：https://github.com/itzzace/ytmace/releases/tag/v0.2.2",
+      "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.2/YTMACE_0.2.2_YouTubeMusic_9.51.1.ipa",
+      "size": 106407798,
       "minOSVersion": "17.0",
       "appPermissions": {
         "entitlements": [],
@@ -176,10 +176,10 @@
       "versions": [
         {
           "version": "9.51.1",
-          "date": "2026-12-23T18:08:05Z",
-          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.1/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
-          "size": 106355420,
-          "localizedDescription": "【中文版】YTMACE v0.2.1，基于 YouTube Music 9.51.1。官方发布页：https://github.com/itzzace/ytmace/releases/tag/v0.2.1",
+          "date": "2027-01-01T22:01:43Z",
+          "downloadURL": "https://github.com/itzzace/ytmace/releases/download/v0.2.2/YTMACE_0.2.2_YouTubeMusic_9.51.1.ipa",
+          "size": 106407798,
+          "localizedDescription": "【中文版】YTMACE v0.2.2，基于 YouTube Music 9.51.1。官方发布页：https://github.com/itzzace/ytmace/releases/tag/v0.2.2",
           "minOSVersion": "17.0"
         }
       ]
