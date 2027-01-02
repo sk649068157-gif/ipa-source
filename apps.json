@@ -196,7 +196,7 @@
       "versionDate": "2026-12-30",
       "versionDescription": "【中文版】EeveeSpotify 基于 Spotify 9.2.10（PATCHED 版，付费证书用）。官方项目：https://github.com/SideloadLabs/EeveeSpotifyReincarnated",
       "downloadURL": "https://files.catbox.moe/a80z7u.ipa",
-      "size": 143399928,
+      "size": 139106988,
       "minOSVersion": "15.0",
       "tintColor": "1DB954",
       "appPermissions": {
@@ -208,7 +208,7 @@
           "version": "9.2.10",
           "date": "2026-12-30",
           "downloadURL": "https://files.catbox.moe/a80z7u.ipa",
-          "size": 143399928,
+          "size": 139106988,
           "localizedDescription": "【中文版】EeveeSpotify 基于 Spotify 9.2.10（PATCHED 版，付费证书用）。官方项目：https://github.com/SideloadLabs/EeveeSpotifyReincarnated",
           "minOSVersion": "15.0"
         }
