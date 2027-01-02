@@ -214,26 +214,6 @@ yt = {
     "appPermissions": {"entitlements": [], "privacy": {}},
 }
 
-rel_ytm = get("https://api.github.com/repos/itzzace/ytmace/releases/latest")
-ipa_ytm = [a for a in rel_ytm["assets"] if a["name"].endswith(".ipa") and "iOS16" not in a["name"]][0]
-ytm_version = ipa_ytm["name"].split("_YouTubeMusic_")[1].replace(".ipa", "")
-
-ytm = {
-    "name": "YTMACE",
-    "bundleIdentifier": "com.google.ios.youtubemusic",
-    "developerName": "itzzace",
-    "subtitle": "YouTube Music 增强版 · 后台播放/无广告/下载",
-    "localizedDescription": "YTMACE 是免费开源的 iOS YouTube Music 增强版（YTKACE 同作者），支持后台播放、无广告、下载、SponsorBlock 等。IPA 下载链接直达官方 GitHub 发布（itzzace/ytmace），不重新打包。需要 iOS 17 或更高版本。",
-    "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/94/06/7f/94067f8a-66ba-d58a-607b-9a7deb1e5532/logo_youtube_music_2024_q4_color-0-0-1x_U007emarketing-0-0-0-7-0-0-0-85-220.png/512x512bb.jpg",
-    "category": "entertainment",
-    "version": ytm_version,
-    "versionDate": rel_ytm["published_at"],
-    "versionDescription": f"【中文版】YTMACE {rel_ytm['tag_name']}，基于 YouTube Music {ytm_version}。官方发布页：{rel_ytm['html_url']}",
-    "downloadURL": ipa_ytm["browser_download_url"],
-    "size": ipa_ytm["size"],
-    "minOSVersion": "17.0",
-    "appPermissions": {"entitlements": [], "privacy": {}},
-}
 
 rel2 = get("https://api.github.com/repos/NeoFreeBird/app/releases/latest")
 ipa2 = [a for a in rel2["assets"] if a["name"].endswith(".ipa") and "sideloaded-X" in a["name"]][0]
@@ -292,11 +272,11 @@ eevee = {
 source = {
     "name": "孙先生的软件源",
     "identifier": "com.sun.source",
-    "subtitle": "RyukGram + YTKACE + YTMACE + NeoFreeBird + EeveeSpotify，下载链接直达官方项目",
-    "description": "个人自建源：RyukGram、YTKACE、YTMACE、NeoFreeBird、EeveeSpotify。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
+    "subtitle": "RyukGram + YTKACE + NeoFreeBird + EeveeSpotify，下载链接直达官方项目",
+    "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird、EeveeSpotify。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
     "iconURL": ryuk["apps"][0].get("iconURL", ""),
     "tintColor": "0A84FF",
-    "apps": [add_versions(localize_ryuk(ryuk["apps"][0])), add_versions(yt), add_versions(ytm), add_versions(nfb), add_versions(eevee)],
+    "apps": [add_versions(localize_ryuk(ryuk["apps"][0])), add_versions(yt), add_versions(nfb), add_versions(eevee)],
     "news": [],
 }
 json.dump(source, open("apps.json", "w"), ensure_ascii=False, indent=2)
