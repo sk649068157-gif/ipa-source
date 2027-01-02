@@ -269,38 +269,14 @@ eevee = {
     "appPermissions": {"entitlements": [], "privacy": {}},
 }
 
-# Coda：官方 GitHub 最新 release 里的 altstore.json 资产即其官方源条目，取字段不凭搜索片段
-rel3 = get("https://api.github.com/repos/Wow-CaiCai/Coda/releases/latest")
-alt_asset = [a for a in rel3["assets"] if a["name"] == "altstore.json"][0]
-coda_src = get(alt_asset["browser_download_url"])
-coda_raw = coda_src["apps"][0]
-coda_ver = coda_raw["versions"][0]
-coda = {
-    "name": "Coda",
-    "bundleIdentifier": coda_raw["bundleIdentifier"],
-    "developerName": coda_raw.get("developerName", "Wow-CaiCai"),
-    "subtitle": "原生音乐客户端 · 插件接入多平台",
-    "localizedDescription": "Coda 是开源原生音乐客户端（Wow-CaiCai/Coda），本身不内置任何音乐平台，在「设置 › 插件」安装插件后可接入网易云、QQ音乐、酷狗、汽水、波点等平台，灰歌可换其他平台音源，支持逐字歌词与歌单管理。扫码登录各平台账号，会员权益以账号本身为准。第三方客户端，非官方出品。IPA 下载链接直达官方 GitHub 发布，不重新打包。需要 iOS 16 或更高版本。",
-    "iconURL": coda_raw.get("iconURL", ""),
-    "category": "entertainment",
-    "version": coda_ver["version"],
-    "versionDate": rel3["published_at"],
-    "versionDescription": f"【中文版】Coda {rel3['tag_name']}。官方发布页：{rel3['html_url']}",
-    "downloadURL": coda_ver["downloadURL"],
-    "size": coda_ver["size"],
-    "minOSVersion": coda_ver.get("minOSVersion", "16.0"),
-    "tintColor": "EC4949",
-    "appPermissions": {"entitlements": [], "privacy": {}},
-}
-
 source = {
     "name": "孙先生的软件源",
     "identifier": "com.sun.source",
-    "subtitle": "RyukGram + YTKACE + NeoFreeBird + EeveeSpotify + Coda，下载链接直达官方项目",
-    "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird、EeveeSpotify、Coda。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
+    "subtitle": "RyukGram + YTKACE + NeoFreeBird + EeveeSpotify，下载链接直达官方项目",
+    "description": "个人自建源：RyukGram、YTKACE、NeoFreeBird、EeveeSpotify。所有 IPA 下载链接均指向官方项目文件，不重新打包。",
     "iconURL": ryuk["apps"][0].get("iconURL", ""),
     "tintColor": "0A84FF",
-    "apps": [add_versions(localize_ryuk(ryuk["apps"][0])), add_versions(yt), add_versions(nfb), add_versions(eevee), add_versions(coda)],
+    "apps": [add_versions(localize_ryuk(ryuk["apps"][0])), add_versions(yt), add_versions(nfb), add_versions(eevee)],
     "news": [],
 }
 json.dump(source, open("apps.json", "w"), ensure_ascii=False, indent=2)
